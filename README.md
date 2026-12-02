@@ -27,7 +27,7 @@ Copie os arquivos da pasta `MGKeyGenerator` para o seu projeto e utilize `includ
 
 ## 👤 Autor
 
-**Murilo Gomes Julio**
+**Murilo Gomes**
 
 🔗 [https://mugomes.github.io](https://mugomes.github.io)
 
